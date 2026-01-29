@@ -1,0 +1,9 @@
+[package]
+name = "dna_searcher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bio = "3.0.0"
+memmap2 = "0.9"
+ahash = "0.8"
